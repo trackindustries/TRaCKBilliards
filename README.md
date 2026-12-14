@@ -1,2 +1,81 @@
-# TRaCKBilliards
-Repository for TRaCK Billiards firmware
+# TRaCK Billiards
+
+LED lighting and pocket-sensing games for your pool table. Six light strips run under the rails, a sensor in every pocket knows when a ball drops, and everything is controlled from a web app on your phone or tablet.
+
+This repository holds the firmware releases. The table checks here for updates.
+
+---
+
+## V100 — First release
+
+**Firmware 100** · TRaCK Billiards controller (ESP32-S3)
+
+### Lighting
+- Solid, Breathe, Rainbow chase and Comet modes, any color, adjustable brightness.
+- **Pocket celebration:** a ball dropping into any pocket sets off a burst of light on the rails beside it.
+
+### Game Tracker (8-ball and 9-ball)
+The table keeps score for a normal game. When a ball drops, the app asks who sank it and which ball. Nothing to tap on a miss.
+- 8-ball: solids and stripes set automatically. An 8 on the break wins. An 8 on the break with a scratch loses.
+- 9-ball: racks won carry over from rack to rack.
+- 1–4 players. With 3 or 4 in 8-ball, it's teams.
+
+### Arcade games
+- **Call Shot:** the table calls a ball and a pocket. Hit both for 3 points, the pocket alone for 1. Optional shot timer.
+- **Hot Pocket:** one pocket glows. Sink there for bonus points, then it jumps somewhere else.
+- **Shot Clock:** a countdown that drains around the rails, from green to yellow to red. Extensions and new-rack reset included.
+- **Party Mode:** the rails move to the beat of your music. Tap the tempo, pick a pattern, and spin the pocket roulette.
+- **Target Practice:** lit targets circle the table. Sink a ball while a target touches the pocket. Called shots tell you where to put the cue ball for bonus points.
+
+### Game effects
+Choose the animation, color, speed and brightness for every game event: ball sunk, rack won, scratch, shot clock and more. Set each player's color.
+
+### Setup check
+A step-by-step check after installing:
+- **Strip lengths:** set the LED count for each rail, the strip voltage and your power supply.
+- **Rails, Rail order, Direction and Pockets:** fixes color-order mix-ups and sensor polarity automatically.
+
+### Maintenance
+- Live view of all six pocket sensors, with a flicker counter for lining them up.
+- A **Fake ball** button for each pocket.
+- Rail tests: Flash, RGB and Ends.
+- System info: firmware version, Wi-Fi signal and frame time.
+
+### Updates over Wi-Fi
+**Settings → Maintenance → Updates** checks this page for new firmware and installs it from the app. There's no need to take the controller off the table. If a new version doesn't start properly, the table goes back to the previous one automatically.
+
+---
+
+## Updating
+
+1. Open the app and go to **Settings → Maintenance**.
+2. Tap **Check for updates**, then **Install**.
+3. Keep the page open for about a minute. The rails fill blue while the update installs, then the table restarts.
+
+Your phone needs internet during the update. If you're connected to the table's own network (TRaCK-Billiards), keep mobile data on.
+
+**Upgrading to V100 from an earlier build:** V100 must be installed once over USB, with **Flash Size: 16MB** and **Partition Scheme: 16M Flash (3MB APP/9.9MB FATFS)**. Every update after that can be done from the app.
+
+---
+
+## Repository layout
+
+```
+firmware/
+  latest.json              newest version, its download link, and release notes
+  TRaCKBilliards_V100.bin  firmware files, one per release
+```
+
+`latest.json`:
+
+```json
+{
+  "version": 100,
+  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_V100.bin",
+  "notes": "First release."
+}
+```
+
+---
+
+© TRaCK Industries
