@@ -6,9 +6,9 @@ This repository holds the firmware releases. The table checks here for updates.
 
 ---
 
-## V100 — First release
+## V102 — First release
 
-**Firmware 100** · TRaCK Billiards controller (ESP32-S3)
+**Firmware 102** · TRaCK Billiards controller (ESP32-S3)
 
 ### Lighting
 - Solid, Breathe, Rainbow chase and Comet modes, any color, adjustable brightness.
