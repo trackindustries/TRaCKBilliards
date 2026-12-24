@@ -6,6 +6,27 @@ This repository holds the firmware releases. The table checks here for updates.
 
 ---
 
+## V107 — Steadier marks
+
+**Firmware 107** · TRaCK Billiards controller
+
+### Fixes
+- **Called-shot marks no longer shimmer.** In Target Practice, the white cue-ball marks (and the cyan marks at the top of their pulse) could flicker whenever the table ran below full brightness. FastLED's temporal dithering is now off, so steady lights stay steady.
+
+### Serial monitor
+- The boot summary (`i` key) now shows where to find the app: the home network and address, "joining…", or the table's own network with the last Wi-Fi error.
+- The Alexa line says whether Alexa has started yet.
+
+### For builders
+- `USE_LCD_LED_DRIVER` in `config.h` now defaults to 0 (FastLED's standard RMT driver). The experimental parallel LCD driver made the app sluggish.
+
+Everything from V106 is included: Alexa voice control, and built-in home Wi-Fi for bench builds.
+
+### Updating
+**Settings → Maintenance → Updates → Check for updates → Install V107.**
+
+---
+
 ## V102 — First release
 
 **Firmware 102** · TRaCK Billiards controller (ESP32-S3)

@@ -1,3 +1,5 @@
-{ "version": 106,
-  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v106.bin",
-  "notes": "- OTA and update to Target Practice" }
+{
+  "version": 107,
+  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v107.bin",
+  "notes": "- Steadier marks"
+}
