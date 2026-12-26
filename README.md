@@ -6,6 +6,23 @@ This repository holds the firmware releases. The table checks here for updates.
 
 ---
 
+## V110 — Stripe gap color
+
+**Firmware 110** · TRaCK Billiards controller
+
+### Stripes effect
+- New **Between the stripes** setting for the Stripes animation (Ball sunk and Hot Pocket), under **Settings → Game effects**:
+  - **Rail:** the rail lighting shows between the stripes. This is how it worked before, and it stays the default.
+  - **Off:** dark between the stripes, so the stripes stand out as moving bands.
+  - **Custom:** pick a color for between the stripes, for example gold stripes with blue gaps.
+- The stripe preview on that screen shows the gap color too.
+- Your existing game effect settings carry over.
+
+### Updating
+**Settings → Maintenance → Updates → Check for updates → Install V110.** Then reload the app page.
+
+---
+
 ## V109 — Tidier Lighting page
 
 **Firmware 109** · TRaCK Billiards controller

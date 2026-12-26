@@ -1,5 +1,5 @@
 {
-  "version": 109,
-  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v109.bin",
-  "notes": "- Tidier Lighting page"
+  "version": 110,
+  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v110.bin",
+  "notes": "- Stripe gap color"
 }
