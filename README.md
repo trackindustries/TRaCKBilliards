@@ -6,6 +6,25 @@ This repository holds the firmware releases. The table checks here for updates.
 
 ---
 
+## V108 — Color wheel
+
+**Firmware 108** · TRaCK Billiards controller
+
+### Color wheel
+- **Lighting → Color** now has a color wheel. Drag anywhere on it and the table follows as you go.
+- **Whiteness** slider: fades the color toward white. Brightness stays on its own slider.
+- The wheel follows color changes made by Alexa or another phone.
+
+### Your own preset colors
+- The 8 color buttons are now presets you can set. Tap **Edit presets**, pick a color on the wheel, then tap a button to save that color there. Tap **Done** when finished.
+- Presets are saved on the table, so every phone and iPad sees the same set, and they stay through updates.
+- They start as the ball colors.
+
+### Updating
+**Settings → Maintenance → Updates → Check for updates → Install V108.** Then reload the app page so the new Color card shows.
+
+---
+
 ## V107 — Steadier marks
 
 **Firmware 107** · TRaCK Billiards controller

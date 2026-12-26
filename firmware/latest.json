@@ -1,5 +1,5 @@
 {
-  "version": 107,
-  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v107.bin",
-  "notes": "- Steadier marks"
+  "version": 108,
+  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v108.bin",
+  "notes": "- Color wheel"
 }
