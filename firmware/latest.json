@@ -1,5 +1,5 @@
 {
-  "version": 108,
-  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v108.bin",
-  "notes": "- Color wheel"
+  "version": 109,
+  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v109.bin",
+  "notes": "- Tidier Lighting page"
 }

@@ -6,6 +6,19 @@ This repository holds the firmware releases. The table checks here for updates.
 
 ---
 
+## V109 — Tidier Lighting page
+
+**Firmware 109** · TRaCK Billiards controller
+
+### Lighting page
+- **Fixed the layout on wide phones and small tablets in landscape.** The controls dropped below the table in a narrow column and left an empty space beside it. They now use the full width, and the two columns fit side by side on more iPads.
+- **Removed the Mode, Balls sunk and Brightness boxes** under the table. The Mode card and the Brightness slider already show the same thing.
+
+### Updating
+**Settings → Maintenance → Updates → Check for updates → Install V109.** Then reload the app page.
+
+---
+
 ## V108 — Color wheel
 
 **Firmware 108** · TRaCK Billiards controller
