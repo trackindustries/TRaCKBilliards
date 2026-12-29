@@ -1,5 +1,5 @@
 {
-  "version": 110,
-  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v110.bin",
-  "notes": "- Stripe gap color"
+  "version": 111,
+  "bin": "https://raw.githubusercontent.com/trackindustries/TRaCKBilliards/main/firmware/TRaCKBilliards_v111.bin",
+  "notes": "- 5V and 12V strips, asked on first setup"
 }

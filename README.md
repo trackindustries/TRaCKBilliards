@@ -6,6 +6,23 @@ This repository holds the firmware releases. The table checks here for updates.
 
 ---
 
+## V111 — 5V and 12V strips, asked on first setup
+
+**Firmware 111** · TRaCK Billiards controller
+
+### Strips and power supply
+- The **Setup check** now starts by asking which LED strips you have (**5V** or **12V**) and your power supply's rating in amps, the first time it runs. The table uses these to cap its brightness so the power supply and fuses stay safe.
+- Tables that already saved their strip settings aren't asked again. You can still change them any time in **Settings → Setup check → Strip lengths**.
+- Until a choice is saved, the table now starts at the safe **5V** setting. A 12V table runs dimmer until you pick 12V.
+
+### Setup check tips
+- The tips now use the names on the controller board and in the installation manual: power terminal, main fuse, rail sockets, pocket sockets and the pocket adapters.
+
+### Updating
+**Settings → Maintenance → Updates → Check for updates → Install V111.** Then reload the app page.
+
+---
+
 ## V110 — Stripe gap color
 
 **Firmware 110** · TRaCK Billiards controller
